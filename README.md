@@ -5,8 +5,8 @@
 转动地球，理解世界。以高性能交互式 3D 地球为入口的地理科普平台。
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/chius-me/geomuse?color=2ea44f)](https://github.com/chius-me/geomuse/releases/latest)
-[![CI](https://github.com/chius-me/geomuse/actions/workflows/ci.yml/badge.svg)](https://github.com/chius-me/geomuse/actions)
+[![Release](https://img.shields.io/github/v/release/chius-n/geomuse?color=2ea44f)](https://github.com/chius-n/geomuse/releases/latest)
+[![CI](https://github.com/chius-n/geomuse/actions/workflows/ci.yml/badge.svg)](https://github.com/chius-n/geomuse/actions)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-f38020?logo=cloudflare&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
