@@ -12,7 +12,7 @@
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![MapLibre](https://img.shields.io/badge/MapLibre-GL%20JS-blue?logo=maplibre&logoColor=white)
 
-[在线体验 (Live Demo)](https://geomuse.chius.dev) · [架构文档](docs/architecture/foundation.md) · [设计规范](docs/design/liquid-glass.md)
+[在线体验 (Live Demo)](https://geo.chius.dev) · [架构文档](docs/architecture/foundation.md) · [设计规范](docs/design/liquid-glass.md)
 
 </div>
 
@@ -62,7 +62,7 @@ pnpm test:smoke:install
 
 ## 部署
 
-生产环境：<https://geomuse.chius.dev>。构建导出到 `out/`，由 Cloudflare Workers Static Assets 托管：
+生产环境：<https://geo.chius.dev>。构建导出到 `out/`，由 Cloudflare Workers Static Assets 托管：
 
 ```bash
 pnpm build
